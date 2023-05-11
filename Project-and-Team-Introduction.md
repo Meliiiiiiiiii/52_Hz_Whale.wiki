@@ -30,4 +30,8 @@ However, Behgol will be primarily responsible for creating and configuring the W
 Adhering and implementing the ISA/IEC 62443 will be led by Milan, but will be the responsibility of the entire group. We intend to focus primarily on network segmentation, but will also require the entire group to contribute to establishing zero trust access, privilege segmentation and a secure password policy.
 
 Stephen will be responsible for configuring the improved PfSense firewall configurations. He wants to improve as a project manager and lead projects, so he will be monitoring each group member's progress by checking in with them periodically.  
-![whale](https://photos.google.com/search/_tra_/photo/AF1QipNXCAdM7UxDNSPMV34BqR08dS33zJPc8inBhx5d)
+> # Project Scope/Goal
+The project involves designing a simple virtual IACS (Industrial Automated Control System) network that shows how vulnerabilities in outdated, unpatched and unmonitored control networks can be taken advantage of. We will use ISA/IEC 62443 standards as a guide for hardening our vulnerable network. We intend to expose a vulnerability in Windows7/Modbus/Windows Server/PfSense and exploit it from a WAN connected Kali Linux virtual machine. 
+
+Then, we will use the ISA/IEC 62443 standard as a guide to harden the network, establish zones and conduits, install a firewall, utilize an IDMZ (Industrial Demilitarized Zone), and configure a SIEM (Security Information and Event Management) system. Additionally, we will use Docker to containerize the engineering workstation, industrial plant floor, and the enterprise server to decrease the amount of necessary local computing power to operate the network. 
+
