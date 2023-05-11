@@ -29,5 +29,5 @@ However, Behgol will be primarily responsible for creating and configuring the W
 
 Adhering and implementing the ISA/IEC 62443 will be led by Milan, but will be the responsibility of the entire group. We intend to focus primarily on network segmentation, but will also require the entire group to contribute to establishing zero trust access, privilege segmentation and a secure password policy.
 
-Stephen will be responsible for configuring the improved PfSense firewall configurations. He wants to improve as a project manager and lead projects, so he will be monitoring each group member's progress by checking in with them periodically.
-- ![whale](https://photos.google.com/search/_tra_/photo/AF1QipOEOavOLV7_Z4TJuTnZ4abskumqvyfh0fOX01zH) Item 3
+Stephen will be responsible for configuring the improved PfSense firewall configurations. He wants to improve as a project manager and lead projects, so he will be monitoring each group member's progress by checking in with them periodically.  
+![whale](https://photos.google.com/search/_tra_/photo/AF1QipNXCAdM7UxDNSPMV34BqR08dS33zJPc8inBhx5d)
