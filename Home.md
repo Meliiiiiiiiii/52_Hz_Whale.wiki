@@ -1,6 +1,7 @@
 > # Designing And Securing An IACS Network   
-![whale](https://photos.google.com/photo/AF1QipOEOavOLV7_Z4TJuTnZ4abskumqvyfh0fOX01zH)
-> # Prepared by [Steven](https://github.com/bearsears), [Behgol](https://github.com/behgol), [Milan](https://github.com/pyrovatra) , and [Melina](https://github.com/Meliiiiiiiiii)
+
+![image](https://github.com/Meliiiiiiiiii/52_Hz_Whale/assets/127452864/fa552020-82ad-4706-8b31-c13300c64bec)
+ , and [Melina](https://github.com/Meliiiiiiiiii)
 > # About  
 > # Contents  
 - Introduction   
